@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Saved models — mounted as a volume at runtime, not baked into the image
+core/saved_models/*.pkl
+
+# Dev/editor
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Test / docs
+tests/
+*.md
+*.txt.bak
+*.csv
+**/*.csv

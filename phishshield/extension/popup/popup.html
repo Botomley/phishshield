@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PhishShield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="shell">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">🛡️ PhishShield</div>
+      <div class="badge" id="api-status">●</div>
+    </header>
+
+    <!-- URL display -->
+    <div class="url-bar" id="url-bar">
+      <span id="current-url">Loading...</span>
+    </div>
+
+    <!-- Scanning state -->
+    <div id="state-scanning" class="state">
+      <div class="spinner"></div>
+      <p class="state-label">Analyzing URL...</p>
+    </div>
+
+    <!-- Result state -->
+    <div id="state-result" class="state hidden">
+      <div id="verdict-card" class="verdict-card">
+        <div id="verdict-icon" class="verdict-icon"></div>
+        <div id="verdict-text" class="verdict-text"></div>
+        <div id="verdict-sub" class="verdict-sub"></div>
+      </div>
+
+      <!-- Probability bar -->
+      <div class="prob-section">
+        <div class="prob-label">
+          <span>Phishing Probability</span>
+          <span id="prob-pct"></span>
+        </div>
+        <div class="prob-track">
+          <div id="prob-fill" class="prob-fill"></div>
+        </div>
+      </div>
+
+      <!-- Indicators -->
+      <div class="indicators" id="indicators"></div>
+
+      <!-- Actions -->
+      <div class="actions">
+        <button class="btn btn-secondary" id="btn-rescan">↻ Rescan</button>
+        <button class="btn btn-primary" id="btn-details">Details</button>
+      </div>
+    </div>
+
+    <!-- Error state -->
+    <div id="state-error" class="state hidden">
+      <p class="error-msg" id="error-msg"></p>
+      <button class="btn btn-secondary" id="btn-retry">Retry</button>
+    </div>
+
+    <!-- Settings row -->
+    <footer class="footer">
+      <label class="toggle-label">
+        <input type="checkbox" id="auto-scan-toggle">
+        <span>Auto-scan pages</span>
+      </label>
+      <a id="dashboard-link" href="http://localhost:8501" target="_blank" class="footer-link">Dashboard ↗</a>
+    </footer>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

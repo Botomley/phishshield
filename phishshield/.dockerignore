@@ -1,0 +1,38 @@
+# Datasets — these are huge and never needed in any container
+*.csv
+*.tsv
+*.json.gz
+*.parquet
+*.h5
+*.hdf5
+
+# ML artefacts that get mounted as volumes
+**/*.pkl
+**/*.joblib
+**/*.model
+**/*.bin
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Git
+.git/
+.gitignore
